@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid #1c4e3f;
+  outline-offset: 2px;
+}
+
+/* ---------- Signature element: the Pipeline Rail ----------
+   A literal rendering of the application journey — Applied,
+   Shortlisted, Selected/Rejected — used on job-seeker and
+   recruiter dashboards wherever an application's status appears. */
+
+.rail {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.rail-step {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.rail-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 9999px;
+  background: #e2dfd6;
+  flex-shrink: 0;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.rail-dot.filled {
+  background: #1c4e3f;
+  transform: scale(1.15);
+}
+
+.rail-dot.rejected {
+  background: #b54a4a;
+}
+
+.rail-line {
+  height: 2px;
+  flex: 1;
+  background: #e2dfd6;
+  margin: 0 0.35rem;
+}
+
+.rail-line.filled {
+  background: #1c4e3f;
+}
+
+.rail-line.rejected {
+  background: #b54a4a;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e2dfd6;
+  border-radius: 0.5rem;
+}
+
+.eyebrow {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b7280;
+}
