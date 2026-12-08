@@ -1,17 +1,10 @@
 {
-  "rewrites": [{ "source": "/api/(.*)", "destination": "http://localhost:5000/api/$1" }],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
       ]
-    }
-  ],
-  "routes": [
-    {
-      "src": "/api/(.*)",
-      "dest": "http://localhost:5000/api/$1"
     }
   ]
 }
